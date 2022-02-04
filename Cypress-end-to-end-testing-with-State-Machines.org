@@ -25,6 +25,18 @@ Cypress is a JavaScript testing tool that helps you write and run tests for your
 
 * How can Cypress with state machines be used for end-to-end testing?
 
+Cypress can be used for end-to-end testing by simulating user interactions with your application. State machines can be used for end-to-end testing to model user interactions with your application.
+
+State machines can be used to model the various states that your application can be in, as well as the transitions between these states. This can be useful for testing the behaviour of your application in different scenarios.
+
+** The state machine skeleton
+
+To generate a testing model, a skeleton of the events and states need to be defined of the specific DOM element you want to test.
+
+https://user-images.githubusercontent.com/80688204/152197450-02c206eb-1dd9-4125-82ac-88ad67647164.png
+
+After creating a skeleton in xstate, you can use this to define with Cypress the states and events. 
+
 ** Defining the states and events
 
 Here you see an example how states are defined. We use cypress to detect a specific string in the web browser to test. 
@@ -35,11 +47,11 @@ This here shows an example how the events are setup. We do this by getting an el
 
 [[https://user-images.githubusercontent.com/80688204/152197045-9fd118e1-022e-42d6-a87a-31059aff81ac.png]]
 
-Cypress can be used for end-to-end testing by simulating user interactions with your application. State machines can be used for end-to-end testing to model user interactions with your application.
-
-State machines can be used to model the various states that your application can be in, as well as the transitions between these states. This can be useful for testing the behaviour of your application in different scenarios.
-
 [[https://user-images.githubusercontent.com/11357486/152544180-0dcf1f23-a31c-4980-b3d2-eb9f138d201f.png]]
+
+
+
+[[https://user-images.githubusercontent.com/80688204/152197122-7ba97062-1588-4096-a980-df525fc9d714.png]]
 
 * Advantages of using state machines for end-to-end testing
 
