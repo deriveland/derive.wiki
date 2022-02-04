@@ -4,7 +4,7 @@ A state machine is a tool that can be used to model the behaviour of an object o
 
 State machines can be used for a variety of purposes, such as modelling the behaviour of user interfaces, modelling the behaviour of systems, and modelling the behaviour of algorithms.
 
-A state machine in JavaScript is defined as Javascript Object in which you can define states and events. A simple way to get a picture of a state machine is to think of it as a dynamic flowchart.
+A state machine is defined in JavaScript as an object in which you can define states and events. A simple way to get an idea of a state machine is to think of it as a dynamic flowchart.
 
 [[https://user-images.githubusercontent.com/80688204/152534915-b7eca0fd-31a4-4445-94de-e0915fb66d88.png]] 
 
@@ -15,54 +15,47 @@ Here is a very simple example showing a structure for opening and closing a form
 
 * What is Cypress?
 
-Cypress is a JavaScript testing tool that helps you write and run tests for your web applications. It has a number of features that make it a great choice for end-to-end testing. These include:
+Cypress is a JavaScript testing tool that allows you to write and run tests for your web applications. It has a number of features that make it a good choice for end-to-end testing. These include:
 
-- Easy to use interface.
+- Easy-to-use user interface.
 - Integrated debugger.
-- Ability to run tests in parallel (It means that it can run multiple tests at the same time)
+- Ability to run tests in parallel (multiple tests can be run at the same time).
 
 [[https://user-images.githubusercontent.com/11357486/152543339-1dbd4a9d-9385-4be3-9bdc-9c5b0cc8ecc9.png]]
 
-* How can Cypress with state machines be used for end-to-end testing?
+* How can Cypress be used with state machines for end-to-end testing?
 
-Cypress can be used for end-to-end testing by simulating user interactions with your application. State machines can be used for end-to-end testing to model user interactions with your application.
+Cypress can be used for end-to-end testing by simulating user interactions with your application. State machines can be used for end-to-end testing by modelling user interactions with your application.
 
-State machines can be used to model the various states that your application can be in, as well as the transitions between these states. This can be useful for testing the behaviour of your application in different scenarios.
+State machines allow you to model the different states your application can be in and the transitions between those states. This can be useful for testing the behaviour of your application in different scenarios.
 
-** The state machine skeleton
+** The skeleton of the state machine
 
-To generate a testing model, a skeleton of the events and states need to be defined of the specific DOM element you want to test.
+To create a test model, you need to define all events and states within your application.
 
 https://user-images.githubusercontent.com/80688204/152197450-02c206eb-1dd9-4125-82ac-88ad67647164.png
 
-After creating a skeleton in xstate, you can use this to define with Cypress the states and events. 
+After that you can use xstate testing library to generate a model for testing various paths with Cypress. 
 
 ** Defining the states and events
 
-Here you see an example how states are defined. We use cypress to detect a specific string in the web browser to test. 
+Here you can see an example of how states are defined. We use Cypress to recognise a specific string in the web browser user interface.
 
 [[https://user-images.githubusercontent.com/11357486/152544508-251d8eed-93fb-45e7-85fb-254fcd049848.png]]
-
-This here shows an example how the events are setup. We do this by getting an element from the DOM and adding a eventlistener to it which we want Cypress to execute. 
 
 [[https://user-images.githubusercontent.com/80688204/152197045-9fd118e1-022e-42d6-a87a-31059aff81ac.png]]
 
 [[https://user-images.githubusercontent.com/11357486/152544180-0dcf1f23-a31c-4980-b3d2-eb9f138d201f.png]]
 
-
-
 [[https://user-images.githubusercontent.com/80688204/152197122-7ba97062-1588-4096-a980-df525fc9d714.png]]
 
-* Advantages of using state machines for end-to-end testing
+* Advantages of using state machines for end-to-end testing.
 
-There are a number of benefits to using state machines for end-to-end testing. Some of these include:
+There are a number of advantages to using state machines for end-to-end testing. Some of them are:
 
-- Ease of use. State machines are a concise way of representing the state of your application. This makes them easy to use for end-to-end testing.
+- Ease of use. State machines are a concise way to represent the state of your application. This makes them easy to use for end-to-end testing.
 - Flexibility. State machines can be used to model the behaviour of any type of application. This makes them a versatile tool for end-to-end testing.
-- Simplicity. State machines are a simple way of representing the state of your application. This makes them easy to understand and use.
-- Reusability. State machines can be reused for multiple tests, which helps to keep your tests organised and easy to maintain.
+- Simplicity. State machines are a simple way to represent the state of your application. This makes them easy to understand and use.
+- Reusability. State machines can be reused for multiple tests, which helps keep your tests organised and easy to maintain.
 
 [[https://user-images.githubusercontent.com/11357486/152544382-510936b5-aae4-465a-91f1-7ba08eea0667.png]]
-
-
-
