@@ -45,10 +45,10 @@ State machines can be used to model the various states that your application can
 
 There are a number of benefits to using state machines for end-to-end testing. Some of these include:
 
--Ease of use. State machines are a concise way of representing the state of your application. This makes them easy to use for end-to-end testing.
--Flexibility. State machines can be used to model the behaviour of any type of application. This makes them a versatile tool for end-to-end testing.
--Simplicity. State machines are a simple way of representing the state of your application. This makes them easy to understand and use.
--Reusability. State machines can be reused for multiple tests, which helps to keep your tests organised and easy to maintain.
+- Ease of use. State machines are a concise way of representing the state of your application. This makes them easy to use for end-to-end testing.
+- Flexibility. State machines can be used to model the behaviour of any type of application. This makes them a versatile tool for end-to-end testing.
+- Simplicity. State machines are a simple way of representing the state of your application. This makes them easy to understand and use.
+- Reusability. State machines can be reused for multiple tests, which helps to keep your tests organised and easy to maintain.
 
 [[https://user-images.githubusercontent.com/11357486/152544382-510936b5-aae4-465a-91f1-7ba08eea0667.png]]
 
