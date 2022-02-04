@@ -1,0 +1,36 @@
+* Cypress end to end testing with State Machines
+
+Write a 30 minute presentation on "Cypress end to end testing with State Machines":
+
+When it comes to end-to-end testing, Cypress is a great option because it has built-in support for state machines. This makes it easy to write tests that simulate user interactions with your application.
+
+In this presentation, we will look at how Cypress can be used to write tests for state-based applications. We will also explore some of the benefits of using state machines for end-to-end testing.
+
+This presentation consists of the following sections:
+
+-What are state machines?
+-What is Cypress?
+-How can Cypress with state machines be used for end-to-end testing?
+-Advantages of using state machines for end-to-end testing.
+-Examples of Cypress testing for state machines.
+-How its setup
+-Dependencies you need
+-Testing machine skeleton
+-Quick testing demo
+
+* What are state machines?
+
+A state machine is a tool that can be used to model the behaviour of an object or system. It allows you to define the states that an object can assume and the transitions between those states.
+
+State machines can be used for a variety of purposes, such as modelling the behaviour of user interfaces, modelling the behaviour of systems, and modelling the behaviour of algorithms.
+
+A state machine in JavaScript is a structure in which you can define events that flow into a state. A simple way to get a picture of a state machine is to think of it as a dynamic flowchart. 
+
+Here is a very simple example of a state machine, showing a structure for opening and closing a form. As you can see, the visualisation already resembles a flowchart.
+
+[[https://user-images.githubusercontent.com/80688204/152534915-b7eca0fd-31a4-4445-94de-e0915fb66d88.png]]
+
+
+* How can Cypress be used for end-to-end testing?
+
+Cypress can be used for end-to-end testing by simulating user interactions with your application. To do this, you can use the Cypress state machine feature
