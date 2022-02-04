@@ -33,11 +33,11 @@ State machines allow you to model the different states your application can be i
 
 To create a test model, you need to define all events and states within your application.
 
-https://user-images.githubusercontent.com/80688204/152197450-02c206eb-1dd9-4125-82ac-88ad67647164.png
+[[https://user-images.githubusercontent.com/80688204/152197450-02c206eb-1dd9-4125-82ac-88ad67647164.png]]
 
 After that you can use xstate testing library to generate a model for testing various paths with Cypress. 
 
-** Defining the states and events
+** Defining the states and events in Cypress
 
 Here you can see an example of how states are defined. We use Cypress to recognise a specific string in the web browser user interface.
 
@@ -45,7 +45,11 @@ Here you can see an example of how states are defined. We use Cypress to recogni
 
 [[https://user-images.githubusercontent.com/80688204/152197045-9fd118e1-022e-42d6-a87a-31059aff81ac.png]]
 
+** Generating the testing paths with xstate and Cypress
+
 [[https://user-images.githubusercontent.com/11357486/152544180-0dcf1f23-a31c-4980-b3d2-eb9f138d201f.png]]
+
+** Algorithm machine that generates the paths for Cypress to use
 
 [[https://user-images.githubusercontent.com/80688204/152197122-7ba97062-1588-4096-a980-df525fc9d714.png]]
 
