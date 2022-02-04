@@ -17,8 +17,6 @@ Here is a very simple example showing a structure for opening and closing a form
 
 Cypress is a JavaScript testing tool that helps you write and run tests for your web applications. It has a number of features that make it a great choice for end-to-end testing. These include:
 
-[[https://user-images.githubusercontent.com/11357486/152544508-251d8eed-93fb-45e7-85fb-254fcd049848.png]]
-
 -Easy to use interface.
 -Integrated debugger.
 -Ability to run tests in parallel (It means that it can run multiple tests at the same time)
@@ -27,9 +25,17 @@ Cypress is a JavaScript testing tool that helps you write and run tests for your
 
 * How can Cypress with state machines be used for end-to-end testing?
 
-Cypress can be used for end-to-end testing by simulating user interactions with your application.
+** Defining the states and events
 
-State machines can be used for end-to-end testing to model user interactions with your application.
+Here you see an example how states are defined. We use cypress to detect a specific string in the web browser to test. 
+
+[[https://user-images.githubusercontent.com/11357486/152544508-251d8eed-93fb-45e7-85fb-254fcd049848.png]]
+
+This here shows an example how the events are setup. We do this by getting an element from the DOM and adding a eventlistener to it which we want Cypress to execute. 
+
+[[https://user-images.githubusercontent.com/80688204/152197045-9fd118e1-022e-42d6-a87a-31059aff81ac.png]]
+
+Cypress can be used for end-to-end testing by simulating user interactions with your application. State machines can be used for end-to-end testing to model user interactions with your application.
 
 State machines can be used to model the various states that your application can be in, as well as the transitions between these states. This can be useful for testing the behaviour of your application in different scenarios.
 
