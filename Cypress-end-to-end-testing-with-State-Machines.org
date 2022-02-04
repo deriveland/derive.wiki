@@ -17,9 +17,9 @@ Here is a very simple example showing a structure for opening and closing a form
 
 Cypress is a JavaScript testing tool that helps you write and run tests for your web applications. It has a number of features that make it a great choice for end-to-end testing. These include:
 
--Easy to use interface.
--Integrated debugger.
--Ability to run tests in parallel (It means that it can run multiple tests at the same time)
+- Easy to use interface.
+- Integrated debugger.
+- Ability to run tests in parallel (It means that it can run multiple tests at the same time)
 
 [[https://user-images.githubusercontent.com/11357486/152543339-1dbd4a9d-9385-4be3-9bdc-9c5b0cc8ecc9.png]]
 
