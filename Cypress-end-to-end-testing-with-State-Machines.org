@@ -17,9 +17,13 @@ Here is a very simple example showing a structure for opening and closing a form
 
 Cypress is a JavaScript testing tool that helps you write and run tests for your web applications. It has a number of features that make it a great choice for end-to-end testing. These include:
 
+[[https://user-images.githubusercontent.com/11357486/152544508-251d8eed-93fb-45e7-85fb-254fcd049848.png]]
+
 -Easy to use interface.
 -Integrated debugger.
 -Ability to run tests in parallel (It means that it can run multiple tests at the same time)
+
+[[https://user-images.githubusercontent.com/11357486/152543339-1dbd4a9d-9385-4be3-9bdc-9c5b0cc8ecc9.png]]
 
 * How can Cypress with state machines be used for end-to-end testing?
 
@@ -29,6 +33,8 @@ State machines can be used for end-to-end testing to model user interactions wit
 
 State machines can be used to model the various states that your application can be in, as well as the transitions between these states. This can be useful for testing the behaviour of your application in different scenarios.
 
+[[https://user-images.githubusercontent.com/11357486/152544180-0dcf1f23-a31c-4980-b3d2-eb9f138d201f.png]]
+
 * Advantages of using state machines for end-to-end testing
 
 There are a number of benefits to using state machines for end-to-end testing. Some of these include:
@@ -37,6 +43,8 @@ There are a number of benefits to using state machines for end-to-end testing. S
 -Flexibility. State machines can be used to model the behaviour of any type of application. This makes them a versatile tool for end-to-end testing.
 -Simplicity. State machines are a simple way of representing the state of your application. This makes them easy to understand and use.
 -Reusability. State machines can be reused for multiple tests, which helps to keep your tests organised and easy to maintain.
+
+[[https://user-images.githubusercontent.com/11357486/152544382-510936b5-aae4-465a-91f1-7ba08eea0667.png]]
 
 
 
