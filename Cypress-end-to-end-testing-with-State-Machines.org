@@ -65,6 +65,7 @@ There are a number of advantages to using state machines for end-to-end testing.
 - Reusability. State machines can be reused for multiple tests, which helps keep your tests organised and easy to maintain.
 
 [[https://user-images.githubusercontent.com/11357486/152544382-510936b5-aae4-465a-91f1-7ba08eea0667.png]]
+
 [[https://user-images.githubusercontent.com/12634051/152698237-fd6f8a19-4341-46da-8a4b-87420a2d2f56.jpg]]
 
 * Summary
