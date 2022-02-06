@@ -1,3 +1,7 @@
+* Why test with cypress and test machines?
+
+End to end testing within an application is very benificial, as it simulates the user going through an application. This way, you can find a lot of bugs before you release the application on production. The downside from this though, is that it is quite time intensive work to write all the tests for cypress to test your application. This is where State machines come in. Cypress can use Xstate to generate a lot of different testing paths for you through an algorithm?
+
 * What are state machines?
 
 A state machine is a tool that can be used to model the behaviour of an object or system. It allows you to define the states that an object can assume and the transitions between those states.
