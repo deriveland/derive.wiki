@@ -13,6 +13,8 @@ Here is a very simple example showing a structure for opening and closing a form
 [[https://user-images.githubusercontent.com/80688204/152535041-c3207708-d7ca-45a7-9711-8c7cf738dde8.png]]
 [[https://stately.ai/viz/7a3ea0a0-8243-4d69-9346-df9f70f0d694]]
 
+You might have actually been using state machines already without knowing. For example, promises in javascript are also state machines. A promise has a initial state which is pending. And then, the promise will either flow to a new state which is =fulfilled= or =rejected=. A Promise will also stay always true to its state flow. for example, a promise can not go from fulfilled to rejected.
+
 * What is Cypress?
 
 Cypress is a JavaScript testing tool that allows you to write and run tests for your web applications. It has a number of features that make it a good choice for end-to-end testing. These include:
