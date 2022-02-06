@@ -67,5 +67,3 @@ There are a number of advantages to using state machines for end-to-end testing.
 * Summary
 
 Cypress and State Machines together can be used for End to End Testing. Cypress can be used to simulate user interactions and state machines can be used to model the different states and transitions between those states and explore different paths user can interact with your application.
-
-[[https://user-images.githubusercontent.com/11357486/152550235-2ca84aaa-09b7-454c-9d35-736d85321a67.png]]
