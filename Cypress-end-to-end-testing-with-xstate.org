@@ -66,11 +66,13 @@ State machines allow you to model the different states your application can be i
 
 ** The skeleton of the state machine
 
-To create a test model, you need to define all events and states within your application.
+To create a test model, you need to define all events and states within your application. This can be done by creating a skeleton amachine of what the component or application looks like. In this skeleton machine you define only the events and states. After that you can use later on the Xstate testing library to generate a model with this skeleton machine for testing various paths in Cypress.
+
+In /picture 4/ you can see an example of a skeleton machine. This skeleton describes the functionality of a slider component. The slider can be in multiple different states, each of which have events. It might look like some of the code is duplicated, but it is important that each state has its own defined events so that all the different possible paths can be generated.
 
 [[https://user-images.githubusercontent.com/80688204/152197450-02c206eb-1dd9-4125-82ac-88ad67647164.png]]
 
-After that you can use xstate testing library to generate a model for testing various paths with Cypress. 
+/Picture 4: example of a skeleton machine that describes the events and states of a slider component./
 
 ** Defining the states and events in Cypress
 
