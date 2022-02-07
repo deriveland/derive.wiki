@@ -1,12 +1,14 @@
-* Why test with cypress and test machines?
+* Why test with cypress and state machines?
 
-End to end testing within an application is very benificial, as it simulates the user going through an application. This way, you can find a lot of bugs before you release the application on production. The downside from this though, is that it is quite time intensive work to write all the tests for cypress to test your application. This is where State machines come in. Cypress can use Xstate to generate a lot of different testing paths for you through an algorithm.
+End to end testing within an application can be very beneficial. It simulates user behaviour by going through your application. This way, a lot of bugs can be found that otherwise the user would run into. Aside from that, it also offers stability within your application since you will be able to test your application rigorously before doing an release. 
+
+There are some downsides though. First of all it is quite time intensive work to write all the tests to run with a tool like Cypress. Secondly, when you write a lot of tests within a big application, it can take a very long time to run them. This is where State machines come in. Cypress can use Xstate library to generate a lot of different testing paths for you through an algorithm. Aside from that, Xstate can also give you the option to easely run a smoke test next to an end to end test. This way you don't have to worry as much to run long tests to check the stability of your release.
 
 [[https://xstate.js.org/docs/]]
 
 [[https://docs.cypress.io/guides/getting-started/installing-cypress#Installing]]
 
-* What are state machines (xstate)?
+* What are state machines (Xstate)?
 
 A state machine is a tool that can be used to model the behaviour of an object or system. It allows you to define the states that an object can assume and the transitions between those states.
 
