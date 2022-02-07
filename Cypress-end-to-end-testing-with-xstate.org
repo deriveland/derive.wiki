@@ -4,6 +4,8 @@ End to end testing within an application can be very beneficial. It simulates us
 
 There are some downsides though. First of all it is quite time intensive work to write all the tests to run with a tool like Cypress. Secondly, when you write a lot of tests within a big application, it can take a very long time to run them. This is where State machines come in. Cypress can use Xstate library to generate a lot of different testing paths for you through an algorithm. Aside from that, Xstate can also give you the option to easely run a smoke test next to an end to end test. This way you don't have to worry as much to run long tests to check the stability of your release.
 
+** Dependencies
+
 To write end to end tests with Cypress and Xstate, we will need to install them.
 
 To install Xstate you can do:
