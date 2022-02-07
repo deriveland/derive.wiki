@@ -80,13 +80,13 @@ In /picture 5/ you can see an example of how states are defined. Here we use a l
 
 [[https://user-images.githubusercontent.com/11357486/152544508-251d8eed-93fb-45e7-85fb-254fcd049848.png]]
 
-/Picture 5: A list of states based on the skeleton as seen in picture 4./
+/Picture 5: A list of user interface properties defined within certain states./
 
 In /picture 6/ we do the exact same thing for the events. Except here, we want to select certain elements and define an event for them to be executed by cypress.
 
 [[https://user-images.githubusercontent.com/80688204/152197045-9fd118e1-022e-42d6-a87a-31059aff81ac.png]]
 
-/Picture 6: A list of defined events based on the skeleton as seen in picture 4./
+/Picture 6: A list of events (commands) defined based on a skeleton machine that cypress has to execute./
 
 ** Generating the testing paths with xstate and Cypress
 
