@@ -102,7 +102,7 @@ After creating a skeleton and defining the states and events, we can use the Xst
 
 [[https://user-images.githubusercontent.com/12634051/152698237-fd6f8a19-4341-46da-8a4b-87420a2d2f56.jpg]]
 
-/Picture 9: An example of what it would look like how testing paths are generated. The red line would indicate the shortest possible testing path. If we use the 'getShortestPathPlans' function, it would only run this path. If we use 'getSimplePathPlans' it would run through all the paths./
+/Picture 9: An example of what it would look like how testing paths are generated. The red line would indicate the shortest possible testing path. If we use the 'getShortestPathPlans' function, it will only run this path. If we use 'getSimplePathPlans' it will run through all the paths./
 
 ** Algorithm machine that generates the paths for Cypress to use
 
