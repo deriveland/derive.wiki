@@ -28,7 +28,7 @@ A state machine is a tool that can be used to model the behaviour of an object o
 
 State machines can be used for a variety of purposes, such as modelling the behaviour of user interfaces, modelling the behaviour of systems, and modelling the behaviour of algorithms.
 
-A state machine is defined in JavaScript as an object in which you can define states and events. A simple way to get an idea of a state machine is to think of it as a dynamic flowchart.
+In JavaScript a state machine is defined as an object in which you can define states and events. A simple way to get an idea of a state machine is to think of it as a dynamic flowchart.
 
 [[https://user-images.githubusercontent.com/80688204/152534915-b7eca0fd-31a4-4445-94de-e0915fb66d88.png]] 
 
