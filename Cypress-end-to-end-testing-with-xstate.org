@@ -76,11 +76,17 @@ In /picture 4/ you can see an example of a skeleton machine. This skeleton descr
 
 ** Defining the states and events in Cypress
 
-Here you can see an example of how states are defined. We use Cypress to recognise a specific string in the web browser user interface.
+In /picture 5/ you can see an example of how states are defined. Here we use a lot of regular expressions to find literal strings that are present when the website is in a specific state.
 
 [[https://user-images.githubusercontent.com/11357486/152544508-251d8eed-93fb-45e7-85fb-254fcd049848.png]]
 
+/Picture 5: A list of states based on the skeleton as seen in picture 4./
+
+In /picture 6/ we do the exact same thing for the events. Except here, we want to select certain elements and define an event for them to be executed by cypress.
+
 [[https://user-images.githubusercontent.com/80688204/152197045-9fd118e1-022e-42d6-a87a-31059aff81ac.png]]
+
+/Picture 6: A list of defined events based on the skeleton as seen in picture 4./
 
 ** Generating the testing paths with xstate and Cypress
 
