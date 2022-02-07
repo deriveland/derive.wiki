@@ -52,7 +52,11 @@ Cypress is a JavaScript testing tool that allows you to write and run tests for 
 - Integrated debugger.
 - Ability to run tests in parallel (multiple tests can be run at the same time).
 
+In /picture 3/ you can see what the cypress interface looks like when it's running tests. On the left side you can see the succeeding and failing tests. On the right side you see how cypress is live interacting with your application. It is possible to pause interaction and inspect and debug to see why tests are failing.
+
 [[https://user-images.githubusercontent.com/11357486/152543339-1dbd4a9d-9385-4be3-9bdc-9c5b0cc8ecc9.png]]
+
+/Picture 3: Cypress interface./
 
 * How can Cypress be used with state machines for end-to-end testing?
 
