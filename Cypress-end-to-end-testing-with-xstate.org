@@ -104,9 +104,13 @@ After creating a skeleton and defining the states and events, we can use the Xst
 
 /Picture 9: An example of what it would look like how testing paths are generated. The red line would indicate the shortest possible testing path. If we use the 'getShortestPathPlans' function, it will only run this path. If we use 'getSimplePathPlans' it will run through all the paths./
 
-** Algorithm machine that generates the paths for Cypress to use
+** Modelling the generated paths for Cypress.
+
+The generated paths will be contained inside a new model machine that will be used by Cypress to run all the generated tests. In /picture 10/ you can see how a model machine is being setup.
 
 [[https://user-images.githubusercontent.com/80688204/152197122-7ba97062-1588-4096-a980-df525fc9d714.png]]
+
+/Picture 10: A model machine that contains all the generated paths for Cypress to test./
 
 * Advantages of using state machines for end-to-end testing.
 
