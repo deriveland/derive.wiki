@@ -110,7 +110,7 @@ The generated paths will be contained inside a new model machine that will be us
 
 [[https://user-images.githubusercontent.com/80688204/152197122-7ba97062-1588-4096-a980-df525fc9d714.png]]
 
-/Picture 10: A model machine that contains all the generated paths for Cypress to test./
+/Picture 10: Process of creating a model./
 
 * Advantages of using state machines for end-to-end testing.
 
