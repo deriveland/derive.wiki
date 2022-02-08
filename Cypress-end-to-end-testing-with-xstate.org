@@ -88,6 +88,14 @@ In /picture 6/ we do the exact same thing for the events. Except here, we want t
 
 /Picture 6: A list of events (commands) defined based on a skeleton machine that cypress has to execute./
 
+** Creating the model to generate tests with
+
+To generate the different paths, we need to create a model. We do this by combining the machine skeleton we created with the defined states and events into one object. This new object is what we call a model, this can be used by Xstate to generate all the different paths for Cypress to test. In /picture 10/ you can see an example of how the base of a model looks like.
+
+[[https://user-images.githubusercontent.com/80688204/152197122-7ba97062-1588-4096-a980-df525fc9d714.png]]
+
+/Picture 10: Process of creating a model./
+
 ** Generating the testing paths with xstate and Cypress
 
 After creating a skeleton and defining the states and events, we can use the Xstate library and cypress to generate the different paths for us. In /picture 7/ you can see what this would look like. Here we are defining for cypress to test the shortest possible paths on desktop and mobile of an application.
@@ -103,14 +111,6 @@ After creating a skeleton and defining the states and events, we can use the Xst
 [[https://user-images.githubusercontent.com/12634051/152698237-fd6f8a19-4341-46da-8a4b-87420a2d2f56.jpg]]
 
 /Picture 9: An example of what it would look like how testing paths are generated. The red line would indicate the shortest possible testing path. If we use the 'getShortestPathPlans' function, it will only run this path. If we use 'getSimplePathPlans' it will run through all the paths./
-
-** Creating the model to test with
-
-To generate the different paths, we need to create a model. We do this by combining the machine skeleton we created with the defined states and events into one object. This new object is what we call a model, this can be used by Xstate to generate all the different paths for Cypress to test. In /picture 10/ you can see an example of how the base of a model looks like.
-
-[[https://user-images.githubusercontent.com/80688204/152197122-7ba97062-1588-4096-a980-df525fc9d714.png]]
-
-/Picture 10: Process of creating a model./
 
 * Advantages of using state machines for end-to-end testing.
 
