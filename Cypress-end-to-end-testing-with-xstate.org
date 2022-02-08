@@ -96,6 +96,10 @@ To generate the different paths, we need to create a model. We do this by combin
 
 /Picture 10: Process of creating a model./
 
+[[https://user-images.githubusercontent.com/12634051/152959499-6a21cf89-d5a4-4ada-8cdd-4a6842cdf9b2.png]]
+
+/Picture 11: Using the test model creation method to combine the machine skeleton, states and events to a new model to test with./
+
 ** Generating the testing paths with xstate and Cypress
 
 After creating a skeleton and defining the states and events, we can use the Xstate library and cypress to generate the different paths for us. In /picture 7/ you can see what this would look like. Here we are defining for cypress to test the shortest possible paths on desktop and mobile of an application.
