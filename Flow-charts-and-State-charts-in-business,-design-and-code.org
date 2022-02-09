@@ -14,20 +14,7 @@ In this presentation I want to emphasize how Design Flows and BPMNs resemble sta
 
 There are several benefits of using state charts in business:
 
-1. State charts can help us to make better decisions. For example, if we are trying to decide whether to build a new feature for our app, we can use state charts to help us decide whether the feature is worth building.
 
-2. State charts can help us to understand our system better. By visualising the states the system can be in and the transitions between them, we can understand the system better and make sure it works well.
-
-3. State charts can help us to communicate with others. By using a common notation, such as state charts or BPMN, we can communicate with others more easily about the system we are designing or coding.
-
-4. State charts can help us to improve our code. By understanding the different states and events within the system, we can write code that is more robust and error-free.
-
-5. State charts can help us to model our business processes. By modelling the business process in more detail, we can understand it better and make sure it works well.
-
-Questions:
-- What are state charts and what are they used for? 
-- What are other type of flow charts?
-- How state charts resemble other flow charts?
 
 What are state charts and what are they used for?
 
@@ -65,5 +52,20 @@ State charts can be used to write code itself. With a state machine in place, co
 
 [[https://user-images.githubusercontent.com/80688204/152535041-c3207708-d7ca-45a7-9711-8c7cf738dde8.png]]
 [[https://stately.ai/viz/7a3ea0a0-8243-4d69-9346-df9f70f0d694]]
+
+1. State charts can help us to make better decisions. For example, if we are trying to decide whether to build a new feature for our app, we can use state charts to help us decide whether the feature is worth building.
+
+2. State charts can help us to understand our system better. By visualising the states the system can be in and the transitions between them, we can understand the system better and make sure it works well.
+
+3. State charts can help us to communicate with others. By using a common notation, such as state charts or BPMN, we can communicate with others more easily about the system we are designing or coding.
+
+4. State charts can help us to improve our code. By understanding the different states and events within the system, we can write code that is more robust and error-free.
+
+5. State charts can help us to model our business processes. By modelling the business process in more detail, we can understand it better and make sure it works well.
+
+Questions:
+- What are state charts and what are they used for? 
+- What are other type of flow charts?
+- How state charts resemble other flow charts?
 
 In this presentation, I have shown how state charts can be used in business to help us make better decisions, understand our system better and communicate with others. I have also shown how state charts resemble other flow charts, such as activity diagrams, sequence diagrams and collaboration diagrams.
