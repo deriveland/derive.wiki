@@ -33,4 +33,4 @@ Questions:
 - What are other type of flow charts?
 - How state charts resemble other flow charts?
 
-State charts and other flow charts to model the different states and transitions within a system. This can help us to understand and communicate with others about the system we are designing coding or using. I have shown how state charts can be used to make better decisions, understand system better and communicate with others. I have also shown how state charts resemble other flow charts, such as activity diagrams, sequence diagrams and collaboration diagrams.
+State charts and other flow charts model the different states and transitions within a system. This can help us to understand and communicate with others about the system we are designing coding or using. I have shown how state charts can be used to make better decisions, understand system better and communicate with others. I have also shown how state charts resemble other flow charts, such as activity diagrams, sequence diagrams and collaboration diagrams.
