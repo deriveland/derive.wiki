@@ -1,12 +1,12 @@
-write 30 minutes talk with questions about " Front End of Everything, State Charts as a tool in code, business and design":
+Flow charts are graphical representations of algorithms, or step-by-step procedures for solving a problem. They show the order in which the steps are to be executed, as well as the conditions under which each step is to be taken.
 
-State charts are a great way to visualise the states that an object can be in and the transitions between them. This can be really helpful to understand the system we design, implement and test.
+[[https://user-images.githubusercontent.com/11357486/153225091-550daedf-7a4d-47a7-9b46-87746f70b5c9.png]]
 
-For example, let's say we are designing app store wallet. We can use state charts to visualise all the possible states the wallet can be in and the transitions between them. This can help us to design the system and make sure it is robust and works well.
+State charts are a more specific type of flow chart that show the states and transitions between states for a given system or process. They are commonly used in the design of user interfaces, where different states represent different screens or modes of operation.
 
-State charts can also be really helpful when we are coding. For example, if we are implementing a wallet, since state charts helps us understand the different states and events within the wallet,  we can use this information to write code that is more robust and error-free.
+State charts can be helpful in business decision making of whether to build a new feature for application by visualising the states the app could be in with the new feature and how it would affect the transitions between states.
 
-State charts can also be helpful in business. For example, if we are trying to decide whether to build a new feature for our app, we can use state charts to help us decide whether the feature is worth building. How you may ask: by visualising the states the app could be in with the new feature and how it would affect the transitions between states.
+State charts can be used to write code itself. With a state machine in place, code can be written to respond to specific states and take the appropriate actions on events that happen in those states.
 
 This can resemble BPMN (Business Process Model and Notation), a popular graphical notation used by business analysts and developers to model and analyse business processes. It resembles State Charts by allowing you to model the different states and transitions, but it also includes activities and events, which can help you model the business process in more detail.
 
