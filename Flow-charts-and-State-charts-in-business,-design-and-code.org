@@ -4,49 +4,13 @@ Flow charts are graphical representations of algorithms, or step-by-step procedu
 
 State charts are a more specific type of flow chart that show the states and transitions between states for a given system or process. They are commonly used in the design of user interfaces, where different states represent different screens or modes of operation.
 
-State charts can be helpful in business decision making of whether to build a new feature for application by visualising the states the app could be in with the new feature and how it would affect the transitions between states.
-
-State charts can be used to write code itself. With a state machine in place, code can be written to respond to specific states and take the appropriate actions on events that happen in those states.
-
-This can resemble BPMN (Business Process Model and Notation), a popular graphical notation used by business analysts and developers to model and analyse business processes. It resembles State Charts by allowing you to model the different states and transitions, but it also includes activities and events, which can help you model the business process in more detail.
-
-In this presentation I want to emphasize how Design Flows and BPMNs resemble state charts and how it can be used to align together all the different parts of the company to work with a common goal.
-
-There are several benefits of using state charts in business:
-
-
-
-What are state charts and what are they used for?
-
-
-State charts are a type of flow chart that can be used to visualise the states an object can be in and the transitions between them. This can be really helpful to understand the system we design, implement and test.
-
-What are other type of flow charts?
-
-
-There are several other types of flow charts, such as activity diagrams, sequence diagrams and collaboration diagrams.
-
-How do state charts resemble other flow charts?
-
-
-State charts and other flow charts, such as activity diagrams, sequence diagrams and collaboration diagrams, all allow us to model the different states and transitions within a system. This can help us to understand and communicate with others about the system we are designing or coding.
-
-Summary:
-
-In this presentation, I have shown how state charts can be used in business to help us make better decisions, understand our system better and communicate with others. I have also shown how state charts resemble other flow charts, such as activity diagrams, sequence diagrams and collaboration diagrams.
-
-
-Flow charts are graphical representations of algorithms, or step-by-step procedures for solving a problem. They show the order in which the steps are to be executed, as well as the conditions under which each step is to be taken.
-
-[[https://user-images.githubusercontent.com/11357486/153225091-550daedf-7a4d-47a7-9b46-87746f70b5c9.png]]
-
-State charts are a more specific type of flow chart that show the states and transitions between states for a given system or process. They are commonly used in the design of user interfaces, where different states represent different screens or modes of operation.
-
 [[https://user-images.githubusercontent.com/11357486/153225797-cb5004b5-b569-465c-a746-ddf73ab80fbf.png]]
 
 State charts can be helpful in business decision making of whether to build a new feature for application by visualising the states the app could be in with the new feature and how it would affect the transitions between states.
 
 [[https://user-images.githubusercontent.com/11357486/153226794-2dff5cfd-bd26-4c72-8f09-3a5aa3a234e6.png]]
+
+BPMN (Business Process Model and Notation) is a popular graphical notation used by business analysts and developers to model and analyse business processes. It resembles State Charts by allowing you to model the different states and transitions, but it also includes activities and events, which can help you model the business process in more detail.
 
 State charts can be used to write code itself. With a state machine in place, code can be written to respond to specific states and take the appropriate actions on events that happen in those states.
 
@@ -68,4 +32,4 @@ Questions:
 - What are other type of flow charts?
 - How state charts resemble other flow charts?
 
-In this presentation, I have shown how state charts can be used in business to help us make better decisions, understand our system better and communicate with others. I have also shown how state charts resemble other flow charts, such as activity diagrams, sequence diagrams and collaboration diagrams.
+State charts and other flow charts to model the different states and transitions within a system. This can help us to understand and communicate with others about the system we are designing coding or using. I have shown how state charts can be used to make better decisions, understand system better and communicate with others. I have also shown how state charts resemble other flow charts, such as activity diagrams, sequence diagrams and collaboration diagrams.
