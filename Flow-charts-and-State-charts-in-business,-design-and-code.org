@@ -4,6 +4,7 @@ Flow charts are graphical representations of algorithms, or step-by-step procedu
 [[https://user-images.githubusercontent.com/11357486/153225091-550daedf-7a4d-47a7-9b46-87746f70b5c9.png]]
 
 * State charts
+[[https://user-images.githubusercontent.com/11357486/154128801-939919ca-afaa-46cf-9351-27a258c529a7.png]]
 State charts are a more specific type of flow chart that show the states and transitions between states for a given system or process. They are commonly used in the design of user interfaces, where different states represent different screens or modes of operation.
 
 [[https://user-images.githubusercontent.com/11357486/153225797-cb5004b5-b569-465c-a746-ddf73ab80fbf.png]]
