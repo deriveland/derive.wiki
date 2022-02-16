@@ -35,4 +35,4 @@ State charts can be used to write code itself. With a state machine in place, co
 5. State charts can help model business processes.
 
 * Summary
-State charts and other flow charts model the different states and transitions within a system. This can help us to understand and communicate with others about the system we are designing coding or using. I have shown how state charts can be used to make better decisions, understand system better and communicate with others. I have also shown how state charts resemble other flow charts, such as activity diagrams, sequence diagrams and collaboration diagrams.
+State charts and other flow charts model the different states and transitions within a system. This can help us to understand and communicate with others about the system we are designing coding or using. Charts can be used to make better decisions, understand system better and communicate with others. State charts resemble other flow charts, and provide the real-time aspect to it that can help communicate between developers, designers and business stakeholders.
