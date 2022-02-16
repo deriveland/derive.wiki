@@ -3,6 +3,7 @@ Flow charts are graphical representations of algorithms, or step-by-step procedu
 
 [[https://user-images.githubusercontent.com/11357486/153225091-550daedf-7a4d-47a7-9b46-87746f70b5c9.png]]
 [[https://miro.com/app/dashboard/]]
+[[https://www.figma.com/figjam/]]
 
 * BPMN
 [[https://user-images.githubusercontent.com/11357486/153226794-2dff5cfd-bd26-4c72-8f09-3a5aa3a234e6.png]]
