@@ -20,9 +20,7 @@ State charts can be helpful in business decision making of whether to build a ne
 
 State charts can be used to write code itself. With a state machine in place, code can be written to respond to specific states and take the appropriate actions on events that happen in those states.
 
-[[https://user-images.githubusercontent.com/80688204/152535041-c3207708-d7ca-45a7-9711-8c7cf738dde8.png]]
-[[https://stately.ai/viz/7a3ea0a0-8243-4d69-9346-df9f70f0d694]]
-
+[[https://user-images.githubusercontent.com/11357486/154208334-9ab652cd-eb3b-417f-8be4-242cf3176668.png]]
 
 1. State charts can help us to understand systems better.
 
