@@ -3,6 +3,10 @@ Flow charts are graphical representations of algorithms, or step-by-step procedu
 
 [[https://user-images.githubusercontent.com/11357486/153225091-550daedf-7a4d-47a7-9b46-87746f70b5c9.png]]
 
+* BPMN
+[[https://user-images.githubusercontent.com/11357486/153226794-2dff5cfd-bd26-4c72-8f09-3a5aa3a234e6.png]]
+BPMN (Business Process Model and Notation) is a popular graphical notation used by business analysts and developers to model and analyse business processes. It resembles State Charts by allowing you to model the different states and transitions, but it also includes activities and events, which can help you model the business process in more detail.
+
 * State charts
 [[https://user-images.githubusercontent.com/11357486/154128801-939919ca-afaa-46cf-9351-27a258c529a7.png]]
 State charts are a more specific type of flow chart that show the states and transitions between states for a given system or process. They are commonly used in the design of user interfaces, where different states represent different screens or modes of operation.
@@ -26,11 +30,6 @@ State charts can be used to write code itself. With a state machine in place, co
 4. State charts can help implement designs.
 
 5. State charts can help model business processes.
-
-* BPMN
-[[https://user-images.githubusercontent.com/11357486/153226794-2dff5cfd-bd26-4c72-8f09-3a5aa3a234e6.png]]
-BPMN (Business Process Model and Notation) is a popular graphical notation used by business analysts and developers to model and analyse business processes. It resembles State Charts by allowing you to model the different states and transitions, but it also includes activities and events, which can help you model the business process in more detail.
-
 
 * Summary
 State charts and other flow charts model the different states and transitions within a system. This can help us to understand and communicate with others about the system we are designing coding or using. I have shown how state charts can be used to make better decisions, understand system better and communicate with others. I have also shown how state charts resemble other flow charts, such as activity diagrams, sequence diagrams and collaboration diagrams.
