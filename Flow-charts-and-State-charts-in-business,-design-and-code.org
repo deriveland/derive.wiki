@@ -1,7 +1,7 @@
 * Flow charts
 Flow charts are graphical representations of algorithms, or step-by-step procedures for solving a problem. They show the order in which the steps are to be executed, as well as the conditions under which each step is to be taken.
 
-[[https://user-images.githubusercontent.com/11357486/153225091-550daedf-7a4d-47a7-9b46-87746f70b5c9.png]]
+[[https://user-images.githubusercontent.com/11357486/154208589-a3646526-42c5-4f86-aac1-32a6a46ff6f1.png]]
 [[https://miro.com/app/dashboard/]]
 
 [[https://www.figma.com/figjam/]]
