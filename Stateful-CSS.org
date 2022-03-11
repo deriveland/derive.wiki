@@ -1,0 +1,21 @@
+* Refresher on state machines
+
+A state machine is a tool that can be used to model the behaviour of an object or system. It allows you to define the states that an object can assume and the transitions between those states.
+
+State machines can be used for a variety of purposes, such as modelling the behaviour of user interfaces, modelling the behaviour of systems, and modelling the behaviour of algorithms.
+
+In JavaScript a state machine is defined as an object in which you can define states and events. A simple way to get an idea of a state machine is to think of it as a dynamic flowchart.
+
+In /picture 1/ you can see a simple example of a state machine. It shows a structure for opening and closing a form. As you can see, the visualisation already resembles a flowchart.
+
+[[https://user-images.githubusercontent.com/80688204/152534915-b7eca0fd-31a4-4445-94de-e0915fb66d88.png]]
+
+/Picture 1: Example of a state machine modelling the structure of a toggle button that shows and hides a form./
+
+In /picture 2/ you can see another example of a state machine. This is a more complex state machine that shows the structure of a hamburger menu. Although it looks more complex, the flow of events and states still makes it very readable and easy to understand how it works.
+
+[[https://user-images.githubusercontent.com/80688204/152535041-c3207708-d7ca-45a7-9711-8c7cf738dde8.png]]
+
+/Picture 2: Example of a state machine modelling the structure of a hamburger menu./
+
+You can view and interact with the state machine here: [[https://stately.ai/viz/7a3ea0a0-8243-4d69-9346-df9f70f0d694]]
