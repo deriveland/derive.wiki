@@ -19,3 +19,12 @@ In /picture 2/ you can see another example of a state machine. This is a more co
 /Picture 2: Example of a state machine modelling the structure of a hamburger menu./
 
 You can view and interact with the state machine here: [[https://stately.ai/viz/7a3ea0a0-8243-4d69-9346-df9f70f0d694]]
+
+* What is stateful CSS?
+
+Stateful css, as the name describes already, is CSS that is written based on a certain state that the application currently is in. What this means, is that components can have their own unique CSS based on the application state.
+
+** How does it work?
+
+Stateful CSS in this case, is based on an application that is written with as foundation a state machine. With this, the application can define its own CSS states by applying them as a data attribute classes in HTML.
+
